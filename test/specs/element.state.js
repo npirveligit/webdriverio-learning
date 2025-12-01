@@ -9,10 +9,14 @@ describe('Dynamic Controls test', () => {
         await $('//button[text() = "Enable"]').click()
         
         let inputField = await $('#input-example input')
+        await inputField.waitForEnabled()
         //expect that inputField is enabled
 
+        await inputField.setValue(randomString)
         //input randomString into inputField
 
+        let text = await inputField.getValue()
+        expect(text).toEqual(randomString)
         //expect that randomString is displayed
     })
 })
