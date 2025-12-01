@@ -8,8 +8,10 @@ describe('Alert Handling test', () => {
         await $('[onclick="jsAlert()"]').click()
         
         //accept alert
+        await browser.acceptAlert()
 
         //expect that successfulMessage is displayed
+        await expect($('#result')).toHaveText(successfulMessage)
     })
 })
 

@@ -9,7 +9,7 @@
   },
   "scripts": {
     "wdio": "wdio run ./wdio.conf.js",
-    "test:alert:handling": "wdio --spec ./test/specs/alert.handling.js",
+    "test:alert:handling": "wdio run ./wdio.conf.js --spec ./test/specs/alert.handling.js",
     "test:basic:auth": "wdio --spec ./test/specs/basic.auth.js",
     "test:data:table": "wdio --spec ./test/specs/data.table.js",
     "test:element:state": "wdio --spec ./test/specs/element.state.js",
