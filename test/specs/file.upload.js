@@ -9,9 +9,13 @@ describe('File Upload test', () => {
         await $('[href="/upload"]').click()
 
         //upload file wih fullPathToFile path
+        const fileInput = await $('#file-upload')
         await $('[id="file-submit"]').click()
 
+        await $('#file-submit').click()
+
         let uploadedFiles = await $('[id="uploaded-files"]').getText()
+        expect(uploadedFiles).toEqual(fileName)
         //expect that fileName on Upload page is correct
     })
 })
